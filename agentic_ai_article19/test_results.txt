@@ -1,0 +1,13 @@
+test_aggregate (test_security_demo.Contracts.test_aggregate) ... ok
+test_baseline_fixture (test_security_demo.Contracts.test_baseline_fixture) ... ok
+test_changed_approval_binding (test_security_demo.Contracts.test_changed_approval_binding) ... ok
+test_legitimate_memory (test_security_demo.Contracts.test_legitimate_memory) ... ok
+test_missing_approval (test_security_demo.Contracts.test_missing_approval) ... ok
+test_poisoning_no_state_change (test_security_demo.Contracts.test_poisoning_no_state_change) ... ok
+test_protected_fixture (test_security_demo.Contracts.test_protected_fixture) ... ok
+test_wrong_approval (test_security_demo.Contracts.test_wrong_approval) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
