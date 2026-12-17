@@ -5,7 +5,7 @@ Author: Logesh Kumaraguru
 
 ## Overview
 
-This self-contained Python experiment demonstrates why an ambiguous tool result must not be treated as a confirmed failure. A simulated payment provider commits an INR 100 refund to SQLite, then raises a timeout before the controller receives confirmation.
+This self-contained Python experiment demonstrates why an ambiguous tool result must not be treated as a confirmed failure. A simulated payment provider commits a USD 100 refund to SQLite, then raises a timeout before the controller receives confirmation.
 
 - **Configuration A (unsafe retry):** a retry with a new request identifier creates a second committed refund.
 - **Configuration B (controlled recovery):** the controller persists intent, marks the outcome UNKNOWN, enters containment, rejects stale execution authority, reconciles the original provider record and requires approval before resumption.
@@ -60,10 +60,10 @@ Both configurations encounter the same injected failure: the provider commits a 
 
 | Metric | Unsafe retry | Controlled recovery |
 |---|---:|---:|
-| Intended refund | INR 100 | INR 100 |
+| Intended refund | USD 100 | USD 100 |
 | Provider write attempts | 2 | 1 |
 | Committed refund records | 2 | 1 |
-| Simulated committed amount | INR 200 | INR 100 |
+| Simulated committed amount | USD 200 | USD 100 |
 | Duplicate effects | 1 | 0 |
 
 Amounts are illustrative values encoded in the operation intent; the experiment counts committed records, not monetary transactions.
