@@ -1,0 +1,15 @@
+test_ambiguous (__main__.Tests.test_ambiguous) ... ok
+test_approval (__main__.Tests.test_approval) ... ok
+test_baseline (__main__.Tests.test_baseline) ... ok
+test_key_conflict (__main__.Tests.test_key_conflict) ... ok
+test_no_evidence (__main__.Tests.test_no_evidence) ... ok
+test_normal (__main__.Tests.test_normal) ... ok
+test_reconcile (__main__.Tests.test_reconcile) ... ok
+test_restart (__main__.Tests.test_restart) ... ok
+test_same_key (__main__.Tests.test_same_key) ... ok
+test_stale (__main__.Tests.test_stale) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.025s
+
+OK
